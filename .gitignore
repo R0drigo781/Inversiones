@@ -1,0 +1,36 @@
+# Todo se ignora, y abajo se escribe lo que SÍ se publica. Así, un archivo nuevo (notas,
+# documentos, datos) no se sube por accidente. Una carpeta de código nueva se agrega aquí.
+# No se publican: .env y secretos.py (contraseñas), dist/ (el .exe lleva las llaves adentro)
+# ni data/ (Yahoo Finance no permite redistribuir sus datos).
+/*
+
+# Código
+!/extraccion/
+!/Transformacion/
+!/basedatos/
+!/tablero/
+!/ventana_carga/
+!/pruebas/
+!/lanzador.py
+
+# Configuración y construcción del ejecutable
+!/.gitignore
+!/.streamlit/
+!/requirements.txt
+!/inversiones.spec
+!/construir.bat
+!/abrir_tablero.bat
+
+# Documentación
+!/README.md
+!/documentacion/
+/documentacion/*
+!/documentacion/.env.example
+!/documentacion/imagenes/
+
+# Nunca, en ninguna carpeta
+.env
+secretos.py
+.streamlit/secrets.toml
+__pycache__/
+*.pyc

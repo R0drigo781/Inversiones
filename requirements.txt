@@ -1,0 +1,31 @@
+# Paquetes del proyecto, con las mismas versiones que dieron los resultados del 24/11/2026.
+# Instalar en el entorno del proyecto (.venv), desde la carpeta del proyecto:
+#   python -m venv .venv
+#   .venv\Scripts\python -m pip install -r requirements.txt
+
+# 1. Extracción (scraping y APIs)
+requests==2.32.3
+beautifulsoup4==4.15.0
+lxml==6.0.0
+curl_cffi==0.17.0
+yfinance==1.8.0
+python-dotenv==1.2.4
+
+# 2 y 3. Limpieza y análisis
+pandas==2.3.2
+numpy==2.1.2
+matplotlib==3.9.2
+openpyxl==3.1.5
+scipy==1.16.3        # pandas la usa para Spearman en los mapas de calor (corr(method="spearman"))
+
+# 4. Carga a MongoDB Atlas
+pymongo==4.19.0
+dnspython==2.9.1
+
+# 5. Tablero
+streamlit==1.63.0
+plotly==7.0.0
+
+# Para construir el ejecutable (.exe)
+pyinstaller==6.13.0
+pyinstaller-hooks-contrib==2025.4

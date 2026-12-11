@@ -1,0 +1,10 @@
+# Configuración de Streamlit para el tablero (se lee al correr desde la carpeta del proyecto).
+[server]
+headless = true          # no pide correo ni abre el navegador solo; lo abre abrir_tablero.bat
+
+[browser]
+gatherUsageStats = false # no envía estadísticas de uso a Streamlit
+
+[theme]
+base = "light"
+primaryColor = "#2a78d6" # azul de la paleta del proyecto
